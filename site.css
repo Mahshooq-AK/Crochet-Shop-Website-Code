@@ -1,5 +1,5 @@
 /* (c) 2026 Mahshooq Ayimbad Kandiyil. All rights reserved. */
-/* Crochet Therappy: page CSS on top of the kit (assets/system.css). Tokens only, no second system. */
+/* The shop: page CSS on top of the kit (assets/system.css). Tokens only, no second system. */
 
 /* logo: the client's round mark beside the name */
 .nav__logo { display: inline-flex; align-items: center; gap: var(--s-3); font-family: var(--font-display); }

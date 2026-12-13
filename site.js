@@ -1,5 +1,5 @@
 /* (c) 2026 Mahshooq Ayimbad Kandiyil. All rights reserved. */
-// Crochet Therappy: the gift list (add several pieces, send them in one WhatsApp message),
+// The shop: the gift list (add several pieces, send them in one WhatsApp message),
 // the collection filter and WhatsApp click counting (GA4, once an id is set in build/data.mjs).
 // The catalogue and the words come from the page (#ct-catalog, #ct-strings), so it works in English and Arabic.
 const WA = 'https://wa.me/YOUR_NUMBER?text=';
@@ -7,7 +7,7 @@ const KEY = 'ct-list';
 const json = (id) => { try { return JSON.parse(document.getElementById(id)?.textContent || '{}'); } catch { return {}; } };
 const catalog = json('ct-catalog');
 const S = Object.assign({ add: 'Add to list', on: 'On your list ✓', empty: 'Your list is empty.', remove: 'Remove',
-  intro: 'Hi Crochet Therappy! I would like to order:', outro: 'Could you confirm the prices, the ready date and delivery in Qatar?',
+  intro: 'Hi! I would like to order:', outro: 'Could you confirm the prices, the ready date and delivery?',
   count1: 'My list, 1 piece', countN: 'My list, {n} pieces' }, json('ct-strings'));
 
 const read = () => { try { return (JSON.parse(localStorage.getItem(KEY)) || []).filter((s) => catalog[s]); } catch { return []; } };
