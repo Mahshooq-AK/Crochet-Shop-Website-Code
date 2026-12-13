@@ -1,0 +1,11 @@
+{
+  "name": "crochet-therappy-website",
+  "private": true,
+  "description": "Crochet Therappy: handmade crochet shop in Qatar, English and Arabic static site",
+  "scripts": {
+    "build": "node build/build.mjs && node build/dist.mjs",
+    "check": "node build/check.mjs",
+    "preview": "node build/serve.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
